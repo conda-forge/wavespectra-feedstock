@@ -1,5 +1,5 @@
 {% set name = "wavespectra" %}
-{% set version = "4.10.0" %}
+{% set version = "4.10.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: bbd3227e180f31a709b6cd5e2d901106a91f57c3e98ef731ac9d246729e47511
+  sha256: 917eb26f05014432d980d09bbf85868bc865da1ee7cdb96e76198d331f5bd758
 
 
 build:
